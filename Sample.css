@@ -1,0 +1,8 @@
+body{
+    background: linear-gradient(rgba(255, 234, 165, 0.6),rgba(0,0,0,0.5)), url(lotus.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
